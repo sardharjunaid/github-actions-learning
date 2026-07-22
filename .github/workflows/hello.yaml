@@ -1,0 +1,13 @@
+---
+name: "hello to develop branch"
+on: 
+    push:
+        branches:
+            - main
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "hello to develop branch"
+              run: echo "helo to develop branch"
+
